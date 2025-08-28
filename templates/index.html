@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Movie Interest Predictor</title>
+</head>
+<body>
+    <h2>Enter Features for Two Users</h2>
+    <form action="/predict" method="post">
+        <label for="feature1">User 1 - Age:</label><br>
+        <input type="text" id="feature1" name="feature1"><br>
+
+        <label for="feature2">User 1 - Gender (1 = Male, 0 = Female):</label><br>
+        <input type="text" id="feature2" name="feature2"><br><br>
+
+        <label for="feature3">User 2 - Age:</label><br>
+        <input type="text" id="feature3" name="feature3"><br>
+
+        <label for="feature4">User 2 - Gender (1 = Male, 0 = Female):</label><br>
+        <input type="text" id="feature4" name="feature4"><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
